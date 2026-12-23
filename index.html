@@ -251,6 +251,19 @@ section{position:relative}
 .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
 .cta-row{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-bottom:44px}
 
+/* ---------- Offrir un café (PayPal) ---------- */
+.tip-banner{display:flex;align-items:center;justify-content:space-between;gap:22px;flex-wrap:wrap;
+  margin-top:26px;padding:22px 26px;border:1px solid rgba(245,180,0,.32);border-radius:var(--radius);
+  background:linear-gradient(90deg,rgba(245,180,0,.09),rgba(245,180,0,.02)),var(--card)}
+.tip-banner .tip-ico{width:46px;height:46px;flex:0 0 46px;border-radius:12px;display:grid;place-items:center;
+  border:1px solid rgba(245,180,0,.4);background:rgba(245,180,0,.1);color:#f5b400}
+.tip-banner .tip-ico svg{width:24px;height:24px}
+.tip-banner .tip-txt{flex:1;min-width:240px}
+.tip-banner h3{font-size:17px}
+.tip-banner p{color:var(--muted);font-size:13.5px;margin-top:6px;line-height:1.6}
+.btn-tip{background:#f5b400;color:#1a1200;box-shadow:0 16px 40px -22px #f5b400;white-space:nowrap}
+.btn-tip:hover{background:#ffc933;transform:translateY(-2px);box-shadow:0 20px 46px -18px #f5b400}
+@media(max-width:640px){.tip-banner{flex-direction:column;align-items:flex-start}.tip-banner .btn-tip{width:100%}}
 /* ---------- Ghostint Tracker ---------- */
 .mode{position:relative;background:linear-gradient(180deg,rgba(255,255,255,.035),rgba(255,255,255,0)),var(--card);
   border:1px solid var(--border);border-radius:var(--radius);padding:30px;overflow:hidden;transition:transform .32s,border-color .32s,box-shadow .32s}
@@ -741,6 +754,20 @@ footer{border-top:1px solid var(--border);background:rgba(6,7,11,.7);padding:64p
           <span data-i18n="tools.c4cta">Sortie dans quelques jours</span>
         </span>
       </article>
+    </div>
+
+    <div class="tip-banner reveal">
+      <div class="tip-ico">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h13v6a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5z"/><path d="M17 9h1.8a2.7 2.7 0 0 1 0 5.4H17"/><path d="M7 3.5v1.8M11 3.5v1.8M15 3.5v1.8"/></svg>
+      </div>
+      <div class="tip-txt">
+        <h3 data-i18n="tip.title">Un café pour le projet ?</h3>
+        <p data-i18n="tip.desc">Mes outils sont gratuits et open source. Si l'un d'eux vous a fait gagner du temps, vous pouvez m'offrir un café via PayPal — c'est optionnel, et ça fait toujours plaisir.</p>
+      </div>
+      <a class="btn btn-tip" href="https://paypal.me/zelao77" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M6 21 8.5 3h6a4.5 4.5 0 0 1 0 9H9.6"/><path d="M14 12h1.2a4.5 4.5 0 0 1 0 9H10"/></svg>
+        <span data-i18n="tip.cta">Offrir un café</span>
+      </a>
     </div>
   </div>
 </section>
@@ -1356,6 +1383,9 @@ var LANG = {
     "tools.soon":"COMING SOON",
     "tools.c4":"Dedicated, hardened browser for OSINT investigations. Session isolation, advanced fingerprint management and built-in tools.",
     "tools.c4cta":"Releasing in a few days",
+    "tip.title":"Buy me a coffee?",
+    "tip.desc":"My tools are free and open source. If one of them saved you some time, you can buy me a coffee via PayPal — it's optional, and always appreciated.",
+    "tip.cta":"Buy me a coffee",
     "trk.eyebrow":"Open-source tool",
     "trk.sub":"OSINT investigation pushed to its limit. Centralise your leads on a dynamic graph, map your targets instantly and switch on AI analysis in one click. A powerful, smooth, open-source tool built for analysts and Threat Intelligence.",
     "trk.cta1":"Open the Tracker","trk.cta2":"Watch the tutorials",
@@ -1453,6 +1483,9 @@ var LANG = {
     "tools.soon":"PRÓXIMAMENTE",
     "tools.c4":"Navegador dedicado y seguro para investigaciones OSINT. Aislamiento de sesiones, gestión avanzada de huellas digitales y herramientas integradas.",
     "tools.c4cta":"Disponible en unos días",
+    "tip.title":"¿Me invitas a un café?",
+    "tip.desc":"Mis herramientas son gratuitas y open source. Si alguna te ha ahorrado tiempo, puedes invitarme a un café por PayPal — es opcional y siempre se agradece.",
+    "tip.cta":"Invitar a un café",
     "trk.eyebrow":"Herramienta open source",
     "trk.sub":"La investigación OSINT llevada al máximo. Centraliza tus indicios en un grafo dinámico, cartografía tus objetivos al instante y activa el análisis por Inteligencia Artificial con un clic. Una herramienta potente, fluida y open source pensada para analistas y Threat Intelligence.",
     "trk.cta1":"Abrir el Tracker","trk.cta2":"Ver los tutoriales",
@@ -1550,6 +1583,9 @@ var LANG = {
     "tools.soon":"EM BREVE",
     "tools.c4":"Navegador dedicado e seguro para investigações OSINT. Isolamento de sessões, gestão avançada de impressões digitais e ferramentas integradas.",
     "tools.c4cta":"Disponível em alguns dias",
+    "tip.title":"Um café para o projeto?",
+    "tip.desc":"As minhas ferramentas são gratuitas e open source. Se alguma delas lhe poupou tempo, pode pagar-me um café via PayPal — é opcional e é sempre bem-vindo.",
+    "tip.cta":"Pagar um café",
     "trk.eyebrow":"Ferramenta open source",
     "trk.sub":"A investigação OSINT levada ao máximo. Centralize os seus indícios num grafo dinâmico, mapeie os seus alvos instantaneamente e ative a análise por Inteligência Artificial com um clique. Uma ferramenta potente, fluida e open source concebida para analistas e Threat Intelligence.",
     "trk.cta1":"Abrir o Tracker","trk.cta2":"Ver os tutoriais",
