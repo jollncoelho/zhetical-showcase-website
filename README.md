@@ -4,6 +4,8 @@
 
 <h1 align="center">ZHÉTICAL — Query Intel</h1>
 
+[![PayPal](https://img.shields.io/badge/PayPal-buy%20me%20a%20coffee-00457C?logo=paypal&logoColor=white)](https://paypal.me/zelao77)
+
 <p align="center">
   Cyber intelligence · Investigations OSINT · Protection des communautés en ligne<br>
   Sensibilisation des familles à la sécurité numérique
@@ -187,3 +189,9 @@ faisable, mais c'est un chantier distinct.
 ---
 
 © 2026 ZHÉTICAL · Query Intel — Belgique
+
+---
+
+## ☕ Buy me a coffee / Offrir un café
+
+Mes outils sont gratuits et open source. Si l'un d'eux vous a fait gagner du temps, vous pouvez m'offrir un café via [paypal.me/zelao77](https://paypal.me/zelao77) — c'est optionnel, et ça fait toujours plaisir.
